@@ -6,13 +6,13 @@ Generated from canonical public HTML. This is an extraction, not independent ver
 
 Source: https://cognis.group/
 
-AI software for African banks, government and enterprise
+Operations and AI software products for Africa
 
 # What We Touch, We Change.
 
 Quod Tango Muto
 
-Cognis builds AI software for African banks, governments and enterprises. Our flagship, Command Centre, gives you one live view of every site and system. We also train the teams who run it.
+Cognis builds operations and AI software products for African banks, government agencies and enterprises. Our flagship, Command Centre, gives you one live view of every site and system, on your own servers. Cognis Academy trains your teams in AI.
 
 [Discuss your AI project ↗](/contact/)
 
