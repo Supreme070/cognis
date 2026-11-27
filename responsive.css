@@ -143,3 +143,10 @@ body.cg-menu-lock { overflow: hidden; }
   /* Grids: single column. */
   [style*="grid-template-columns: repeat("] { grid-template-columns: 1fr !important; }
 }
+
+/* Home first screen on phones: heading on two lines, motto on one, so the
+   first screen keeps its height and nothing sits under the chat button. */
+@media (max-width: 479px) {
+  .cg-home-h1 { font-size: min(28px, 7.2vw) !important; }
+  .cg-home-motto { font-size: 12px !important; line-height: 16px !important; letter-spacing: 1.2px !important; white-space: nowrap; }
+}
