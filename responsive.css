@@ -150,3 +150,9 @@ body.cg-menu-lock { overflow: hidden; }
   .cg-home-h1 { font-size: min(28px, 7.2vw) !important; }
   .cg-home-motto { font-size: 12px !important; line-height: 16px !important; letter-spacing: 1.2px !important; white-space: nowrap; }
 }
+
+/* Home service cards on phones: the text block is pinned 20px from the left,
+   so a full-width block ran 20px past the card and was cut off. */
+@media (max-width: 767px) {
+  #services [data-dc-tpl="160"] { width: auto !important; max-width: none !important; right: 20px !important; }
+}
