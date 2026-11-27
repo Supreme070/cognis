@@ -42,7 +42,7 @@ REPL = {
     "Let's discuss how AI can transform your organization.":
         "Tell us which task is slow, costly or difficult to manage. We will help you work out whether AI is the right fit.",
     "© 2024 Cognis Group. All rights reserved.":
-        "© 2024–2026 Cognis Group. All rights reserved.",
+        "© 2024–2026 Cognis Group. All rights reserved. Cognis Group is a trading name of Cognis Limited, RC 9537691.",
     "Comprehensive consulting and intelligent innovation":
         "One team from the first decision to everyday use",
     "Whether you're optimizing today or building for tomorrow we help you move faster with confidence.":

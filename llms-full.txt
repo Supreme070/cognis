@@ -2962,11 +2962,11 @@ Source: https://cognis.group/privacy-policy/
 
 Last updated 14 April 2026 · Governed by the Nigeria Data Protection Act 2023 and the EU General Data Protection Regulation where applicable.
 
-In plain English: Cognis Group Limited collects only the personal information needed to answer enquiries, deliver client work and keep this website secure. We do not sell personal data. This policy explains what we collect, why we use it, how long we keep it and the choices available to you.
+In plain English: Cognis Limited collects only the personal information needed to answer enquiries, deliver client work and keep this website secure. We do not sell personal data. This policy explains what we collect, why we use it, how long we keep it and the choices available to you.
 
 ## 1. Who we are
 
-Cognis Group Limited is registered with the Corporate Affairs Commission of Nigeria and operates from Lagos, serving organisations across Africa, Europe, and the Americas. For any privacy question, write to [privacy@cognis.group](mailto:privacy@cognis.group) or call +234 908 000 1101.
+Cognis Limited (RC 9537691), trading as Cognis Group, is registered with the Corporate Affairs Commission of Nigeria and operates from Lagos, serving organisations across Africa, Europe, and the Americas. For any privacy question, write to [privacy@cognis.group](mailto:privacy@cognis.group) or call +234 908 000 1101.
 
 ## 2. What we collect
 
@@ -3048,11 +3048,11 @@ Source: https://cognis.group/terms/
 
 Last updated 14 April 2026 · These terms govern use of the cognis.group website only. Client engagements are governed by a separate signed contract.
 
-In plain English: these terms cover your use of [cognis.group](https://cognis.group). They do not create a consulting relationship; client work begins only after Cognis Group Limited and the client sign a separate agreement. The detailed legal terms follow.
+In plain English: these terms cover your use of [cognis.group](https://cognis.group). They do not create a consulting relationship; client work begins only after Cognis Limited and the client sign a separate agreement. The detailed legal terms follow.
 
 ## 1. The Site
 
-Cognis Group Limited operates the Site to describe our services, share insights, and allow prospective clients to reach us. Content on the Site is provided for general informational purposes. It is not legal, financial, regulatory, or engineering advice, and should not be relied upon as such. Every engagement is scoped, contracted, and advised on its own merits.
+Cognis Limited (RC 9537691), trading as Cognis Group, operates the Site to describe our services, share insights, and allow prospective clients to reach us. Content on the Site is provided for general informational purposes. It is not legal, financial, regulatory, or engineering advice, and should not be relied upon as such. Every engagement is scoped, contracted, and advised on its own merits.
 
 ## 2. Acceptable use
 
@@ -3070,7 +3070,7 @@ Transmit malware, spam, or content that is unlawful, defamatory, or harmful.
 
 ## 3. Intellectual property
 
-All content on the Site — including copy, case studies, frameworks, diagrams, illustrations, logos, the Cognis Group name, the motto Quod Tango Muto, and the overall design — is owned by or licensed to Cognis Group Limited and is protected under applicable copyright, trademark, and related laws. You may view, quote briefly with attribution, and share links to our content for non-commercial purposes. Any reproduction, republication, modification, or redistribution beyond that requires written permission.
+All content on the Site — including copy, case studies, frameworks, diagrams, illustrations, logos, the Cognis Group name, the motto Quod Tango Muto, and the overall design — is owned by or licensed to Cognis Limited and is protected under applicable copyright, trademark, and related laws. You may view, quote briefly with attribution, and share links to our content for non-commercial purposes. Any reproduction, republication, modification, or redistribution beyond that requires written permission.
 
 If we publish a downloadable framework, whitepaper, or open resource, the licence terms on that resource govern its use.
 
@@ -3092,13 +3092,13 @@ The Site is provided on an "as is" and "as available" basis. We make no warranti
 
 ## 8. Limitation of liability
 
-To the maximum extent permitted by law, Cognis Group Limited and its directors, employees, and partners shall not be liable for any indirect, incidental, special, consequential, or punitive damages — including loss of profits, data, goodwill, or business opportunity — arising out of or related to your use of the Site. Our total aggregate liability in connection with the Site shall not exceed ₦50,000 (fifty thousand naira).
+To the maximum extent permitted by law, Cognis Limited and its directors, employees, and partners shall not be liable for any indirect, incidental, special, consequential, or punitive damages — including loss of profits, data, goodwill, or business opportunity — arising out of or related to your use of the Site. Our total aggregate liability in connection with the Site shall not exceed ₦50,000 (fifty thousand naira).
 
 This limitation does not apply to any liability that cannot be limited by law, and it does not limit or replace the terms of a separately signed engagement contract.
 
 ## 9. Indemnity
 
-You agree to indemnify and hold harmless Cognis Group Limited from any claim, loss, or liability arising out of your breach of these terms, your misuse of the Site, or your violation of any law or third-party right.
+You agree to indemnify and hold harmless Cognis Limited from any claim, loss, or liability arising out of your breach of these terms, your misuse of the Site, or your violation of any law or third-party right.
 
 ## 10. Changes to these terms
 
