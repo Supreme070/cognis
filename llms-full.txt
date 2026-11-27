@@ -1034,7 +1034,7 @@ Cognis Group does more than give advice. We build and run our own software, with
 
 [Live · Data migration Check every record before you switch. A secure data-migration platform for banks, public institutions and regulated organisations. It checks every record before and after the move and keeps the evidence needed for review. Checks every record and keeps a full history Matches different name formats used in African records Confirms nothing changed or went missing during the move Visit Migratio →](https://migratio.cognis.group)
 
-[Live · Operations monitoring Command Centre Many alerts. One incident. Command Centre reads your servers, apps, databases, network and power across every site, joins alerts about one fault into one incident, and pages the right person. It runs on your own servers. Runs on your own servers. Your data stays with you. Joins alerts about one fault into one incident Pages the right person, once Visit Command Centre →](https://commandcentre.africa/)
+[Live · Operations monitoring Many alerts. One incident. Command Centre reads your servers, apps, databases, network and power across every site, joins alerts about one fault into one incident, and pages the right person. It runs on your own servers. Runs on your own servers. Your data stays with you. Joins alerts about one fault into one incident Pages the right person, once Visit Command Centre →](https://commandcentre.africa/)
 
 Launched October 2026
 
@@ -2760,9 +2760,9 @@ Supreme founded Cognis Group and leads its AI engineering. He turns business nee
 
 His background is in cloud and DevOps engineering: building and running AWS environments with Kubernetes and Terraform, and the monitoring that shows how systems actually behave in production. He also brings technical project management experience, and holds an MBA in Advanced AI and Automation from Nexford University, with postgraduate training in digital innovation and cloud technology.
 
-[Supreme Oyewumi](https://linkedin.com)
+[Supreme Oyewumi](https://www.linkedin.com/in/supremeoyewumi/)
 [@supremeoyewumi](https://x.com)
-[@supremeoyewumi](https://instagram.com)
+[supremeoyewumi.com](https://supremeoyewumi.com)
 
 [Contact Me](/contact/)
 [Back to Team](/about-us/)
@@ -2966,7 +2966,7 @@ In plain English: Cognis Limited collects only the personal information needed t
 
 ## 1. Who we are
 
-Cognis Limited (RC 9537691), trading as Cognis Group, is registered with the Corporate Affairs Commission of Nigeria and operates from Lagos, serving organisations across Africa, Europe, and the Americas. For any privacy question, write to [privacy@cognis.group](mailto:privacy@cognis.group) or call +234 908 000 1101.
+Cognis Limited (RC 9537691), trading as Cognis Group, was registered with the Corporate Affairs Commission of Nigeria on 12 May 2026 and operates from Lagos, serving organisations across Africa, Europe, and the Americas. For any privacy question, write to [privacy@cognis.group](mailto:privacy@cognis.group) or call +234 908 000 1101.
 
 ## 2. What we collect
 
@@ -3052,7 +3052,7 @@ In plain English: these terms cover your use of [cognis.group](https://cognis.gr
 
 ## 1. The Site
 
-Cognis Limited (RC 9537691), trading as Cognis Group, operates the Site to describe our services, share insights, and allow prospective clients to reach us. Content on the Site is provided for general informational purposes. It is not legal, financial, regulatory, or engineering advice, and should not be relied upon as such. Every engagement is scoped, contracted, and advised on its own merits.
+Cognis Limited (RC 9537691), registered with the Corporate Affairs Commission of Nigeria on 12 May 2026 and trading as Cognis Group, operates the Site to describe our services, share insights, and allow prospective clients to reach us. Content on the Site is provided for general informational purposes. It is not legal, financial, regulatory, or engineering advice, and should not be relied upon as such. Every engagement is scoped, contracted, and advised on its own merits.
 
 ## 2. Acceptable use
 

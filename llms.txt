@@ -1,6 +1,6 @@
 # Cognis Group
 
-> Cognis Group (the trading name of Cognis Limited, RC 9537691) is a Lagos-founded AI consulting and engineering company. Its three practices are strategy, workforce training and agent engineering.
+> Cognis Group (the trading name of Cognis Limited, RC 9537691) is a Lagos-founded AI consulting and engineering company. Its three practices are strategy, workforce training and agent engineering. Cognis Limited was registered with the Corporate Affairs Commission of Nigeria on 12 May 2026.
 
 This directory describes public website content. Canonical HTML pages are authoritative. Inclusion in this file does not guarantee search or AI visibility.
 
@@ -8,7 +8,7 @@ Cognis Brain (private AI that runs on your own servers): https://brain.cognis.gr
 
 ## Pages
 
-- [Cognis Group | AI Consulting, Strategy & Agent Engineering](https://cognis.group/): Lagos-based AI consulting firm helping organisations across Nigeria, Africa and beyond plan AI, train their people and build safe tools that improve everyday work.
+- [Cognis Group | AI Consulting, Strategy & Agent Engineering](https://cognis.group/): Lagos-based AI company. We build software products such as Command Centre and Cognis Brain, and help organisations plan AI, train people and adopt safe tools.
 - [About Us | Cognis Group](https://cognis.group/about-us/): Meet Cognis Group, a Lagos AI consulting and engineering firm helping organisations across Africa plan, build and use AI with confidence.
 - [Our Services | Cognis Group](https://cognis.group/our-services/): AI strategy, workforce training and practical automation from one senior-led Cognis team, from the first decision to everyday use.
 - [AI Strategy & Advisory | Cognis Group](https://cognis.group/our-services/ai-strategy-advisory/): Choose the right AI opportunities and get a clear plan with priorities, owners, costs, safeguards and measures of success.
