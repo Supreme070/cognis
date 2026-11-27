@@ -38,9 +38,9 @@ def editorial(source, url):
     source=source.replace('https://ai.cognis.group',ORIGIN+DEMO)
     source=source.replace('dedicated to helping organisations sharper, faster and AI-ready','dedicated to helping organisations work smarter, faster and become AI-ready')
     if url=='/why-cognis/':
-        source=source.replace('Africa’s leading AI consulting firm.','AI consulting and engineering for Africa.')
+        source=source.replace('Africa’s leading AI consulting firm.','AI software and engineering for Africa.')
         source=source.replace('Who is the leading AI consulting firm in Nigeria and Africa?','Where does Cognis work?')
-        source=source.replace('Cognis Group is among the leading AI consulting and engineering firms working in Africa.','Cognis Group provides AI consulting and engineering for organisations in Africa.')
+        source=source.replace('Cognis Group is among the leading AI consulting and engineering firms working in Africa.','Cognis Group builds AI software and provides AI engineering, training and advisory for organisations in Africa.')
         source=source.replace('live AI products run in production, not demos','AI products across workforce, marketing, migration and operations')
     if url in ('/','/products/'):
         doc=Document(source); edits=[]
@@ -159,7 +159,7 @@ def structured(source,url):
     return edit(source,edits)
 
 def export_text(files):
-    short=['# Cognis Group','', '> Cognis Group (the trading name of Cognis Limited, RC 9537691) is a Lagos-founded AI consulting and engineering company. Its three practices are strategy, workforce training and agent engineering. Cognis Limited was registered with the Corporate Affairs Commission of Nigeria on 12 May 2026.','', 'This directory describes public website content. Canonical HTML pages are authoritative. Inclusion in this file does not guarantee search or AI visibility.','', 'Cognis Brain (private AI that runs on your own servers): https://brain.cognis.group','', '## Pages','']
+    short=['# Cognis Group','', '> Cognis Group (the trading name of Cognis Limited, RC 9537691) is a Lagos-founded company that builds AI software for African banks, governments and enterprises. Its flagship product is Command Centre. It also provides AI training, agent engineering and strategy advisory. Cognis Limited was registered with the Corporate Affairs Commission of Nigeria on 12 May 2026.','', 'This directory describes public website content. Canonical HTML pages are authoritative. Inclusion in this file does not guarantee search or AI visibility.','', 'Cognis Brain (private AI that runs on your own servers): https://brain.cognis.group','', '## Pages','']
     full=['# Cognis Group — public website text','', 'Generated from canonical public HTML. This is an extraction, not independent verification of claims. Navigation, scripts and shared footer content are omitted.','']
     def markdown(n):
         if not isinstance(n,Node): return n

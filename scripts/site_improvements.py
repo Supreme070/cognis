@@ -3,8 +3,8 @@ import html
 import re
 from seo_html import Document, Node, edit
 
-WHY_TITLE = 'Why Cognis | AI Consulting & Engineering for Africa'
-WHY_HEADLINE = 'AI consulting and engineering for Africa.'
+WHY_TITLE = 'Why Cognis | AI Software & Engineering for Africa'
+WHY_HEADLINE = 'AI software and engineering for Africa.'
 STYLE = '<link rel="stylesheet" href="/assets/site-improvements.css">'
 
 def opening(source, node, **attrs):

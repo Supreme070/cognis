@@ -6,13 +6,13 @@ Generated from canonical public HTML. This is an extraction, not independent ver
 
 Source: https://cognis.group/
 
-AI strategy, training and engineering for African organisations
+AI software for African banks, government and enterprise
 
 # What We Touch, We Change.
 
 Quod Tango Muto
 
-Cognis Group helps organisations use AI to improve everyday work. We set the strategy, train your people and build practical AI tools that save time, reduce errors and support better decisions. Every engagement leaves your team more capable.
+Cognis builds AI software for African banks, governments and enterprises. Our flagship, Command Centre, gives you one live view of every site and system. We also train the teams who run it.
 
 [Discuss your AI project ↗](/contact/)
 
@@ -54,6 +54,28 @@ Continents engaged
 
 3+
 
+[NewCognis Academy and Imisi Lab are live →](/products/#new)
+
+Products
+
+## Software we build and run.
+
+[All products →](/products/)
+
+[Live · Observability Command Centre One view of every site and system. Alerts about one fault become one incident. Visit Command Centre →](https://commandcentre.africa/)
+
+[Live · Private AI Private AI that runs on your own servers, for banks, government and organisations that cannot send data abroad. Visit Cognis Brain →](https://brain.cognis.group)
+
+[Live · Marketing AI MΛRKETSΛGE Marketing and sales software that plans campaigns, runs them across channels and turns interest into sales opportunities. Visit MarketSage →](https://www.marketsage.africa)
+
+[Live · Data Migration The migration platform for banks, ministries, and regulated enterprises. Reconcile before cutover. Visit Migratio →](https://migratio.cognis.group)
+
+[Live · AI trainingNew Cognis Academy AI courses and team programmes, already delivered for a leading Nigerian energy company. Browse the courses →](https://academy.cognis.group)
+
+[Live · For familiesNew Imisi Lab Coding, robots and AI for children aged 6 to 13, learning at home one small step at a time. Visit Imisi Lab →](https://imisilab.cognis.group)
+
+[Coming soon Ask about Lagos services in English, Yorùbá or Pidgin, and get the right steps, each linked to its official source. YorùbáBáwo ni mo ṣe lè gba tax clearance (e-TCC)?↑ Get notified →](/contact/?interest=eko-one)
+
 Services
 
 ## Three practice areas, one mission
@@ -62,39 +84,17 @@ Whether you are exploring AI for the first time or expanding what already works,
 
 [Explore Our Services](/contact/)
 
-### AI Strategy & Advisory
+### AI Agent & Automation
 
-We help leaders decide where AI can deliver real value, what to do first, who should own it and how to manage the risks.
+We build AI agents and automated workflows that handle repetitive tasks, reduce delays and help your people do more valuable work.
 
 ### AI Training & Workforce
 
 We give leaders, managers and employees the practical skills to use AI confidently, safely and effectively in their own work.
 
-### AI Agent & Automation
+### AI Strategy & Advisory
 
-We build AI agents and automated workflows that handle repetitive tasks, reduce delays and help your people do more valuable work.
-
-[NewCognis Academy and Imisi Lab are live →](/products/#new)
-
-Products
-
-## Software we build and run, not just advise on.
-
-[All products →](/products/)
-
-[Live · Private AI Private AI that runs on your own servers, for banks, government and organisations that cannot send data abroad. Visit Cognis Brain →](https://brain.cognis.group)
-
-[Live · Marketing AI MΛRKETSΛGE Marketing and sales software that plans campaigns, runs them across channels and turns interest into sales opportunities. Visit MarketSage →](https://www.marketsage.africa)
-
-[Live · Data Migration The migration platform for banks, ministries, and regulated enterprises. Reconcile before cutover. Visit Migratio →](https://migratio.cognis.group)
-
-[Live · Observability Command Centre One view of every site and system. Alerts about one fault become one incident. Visit Command Centre →](https://commandcentre.africa/)
-
-[Live · AI trainingNew Cognis Academy AI courses and team programmes, already delivered for a leading Nigerian energy company. Browse the courses →](https://academy.cognis.group)
-
-[Live · For familiesNew Imisi Lab Coding, robots and AI for children aged 6 to 13, learning at home one small step at a time. Visit Imisi Lab →](https://imisilab.cognis.group)
-
-[Coming soon Ask about Lagos services in English, Yorùbá or Pidgin, and get the right steps, each linked to its official source. YorùbáBáwo ni mo ṣe lè gba tax clearance (e-TCC)?↑ Get notified →](/contact/?interest=eko-one)
+We help leaders decide where AI can deliver real value, what to do first, who should own it and how to manage the risks.
 
 Illustrative dashboards: the sample names, task counts and percentages in this section demonstrate interface concepts and are not client results.
 
@@ -302,7 +302,7 @@ Trusted across Africa
 
 # Helping African organisations put AI to work
 
-We are an AI consulting and engineering firm that helps organisations choose the right opportunities, prepare their people and put reliable AI systems into everyday use.
+We build AI software for African banks, governments and enterprises, and we train the teams who run it. Command Centre is our flagship.
 
 [Get Started](/contact/)
 
@@ -338,7 +338,7 @@ Simple
 
 About Us
 
-## An AI consulting and engineering firm
+## An AI software company
 
 ## committed to building
 
@@ -1026,15 +1026,15 @@ Products
 
 # Our products. One company.
 
-Cognis Group does more than give advice. We build and run our own software, with each product designed to solve one clear business problem from beginning to end.
+Cognis Group builds and runs its own software. Each product is designed to solve one clear business problem from beginning to end.
 
-[Live · Private AI AI that never leaves your building. A private AI engine that runs on your own servers, for banks, government and organisations that cannot send data abroad. Your prompts and documents stay inside your infrastructure, and no outside AI company sits in the request path. Runs on your own servers, or hosted for you OpenAI-compatible API, so existing apps can switch A trust layer screens requests before the model sees them Visit Cognis Brain →](https://brain.cognis.group)
+[Live · Operations monitoring Many alerts. One incident. Command Centre reads your servers, apps, databases, network and power across every site, joins alerts about one fault into one incident, and pages the right person. It runs on your own servers. Runs on your own servers. Your data stays with you. Joins alerts about one fault into one incident Pages the right person, once Visit Command Centre →](https://commandcentre.africa/)
 
 [Live · Marketing AI MΛRKETSΛGE Marketing that thinks, acts, and converts. Marketing and sales software that plans campaigns, runs them across different channels and turns interest into sales opportunities. Cognis uses it for its own marketing. Plans and runs campaigns across channels Sales intelligence that scores and routes leads Connects with your CRM and sales tools Visit MarketSage →](https://www.marketsage.africa)
 
 [Live · Data migration Check every record before you switch. A secure data-migration platform for banks, public institutions and regulated organisations. It checks every record before and after the move and keeps the evidence needed for review. Checks every record and keeps a full history Matches different name formats used in African records Confirms nothing changed or went missing during the move Visit Migratio →](https://migratio.cognis.group)
 
-[Live · Operations monitoring Many alerts. One incident. Command Centre reads your servers, apps, databases, network and power across every site, joins alerts about one fault into one incident, and pages the right person. It runs on your own servers. Runs on your own servers. Your data stays with you. Joins alerts about one fault into one incident Pages the right person, once Visit Command Centre →](https://commandcentre.africa/)
+[Live · Private AI AI that never leaves your building. A private AI engine that runs on your own servers, for banks, government and organisations that cannot send data abroad. Your prompts and documents stay inside your infrastructure, and no outside AI company sits in the request path. Runs on your own servers, or hosted for you OpenAI-compatible API, so existing apps can switch A trust layer screens requests before the model sees them Visit Cognis Brain →](https://brain.cognis.group)
 
 Launched October 2026
 
@@ -1089,7 +1089,7 @@ Source: https://cognis.group/why-cognis/
 
 Why Cognis
 
-# AI consulting and engineering for Africa.
+# AI software and engineering for Africa.
 
 When AI needs to move from an idea to a reliable part of everyday work, organisations across Africa and beyond choose Cognis Group.
 
@@ -1217,7 +1217,7 @@ No long-term lock-in
 
 Where does Cognis work?
 
-Cognis Group provides AI consulting and engineering for organisations in Africa. Headquartered in Lagos and engaged across Africa, Europe, and the Americas, it pairs deep African and regulatory context with global engineering, builds governance in from day one, and operates its own AI products in production.
+Cognis Group builds AI software and provides AI engineering, training and advisory for organisations in Africa. Headquartered in Lagos and engaged across Africa, Europe, and the Americas, it pairs deep African and regulatory context with global engineering, builds governance in from day one, and operates its own AI products in production.
 
 What makes Cognis different from other AI consultancies?
 
@@ -2945,7 +2945,7 @@ Team
 
 Executive Director of People & Culture
 
-Obruche leads People & Culture at Cognis Group. She builds the teams behind our consulting and engineering work, sets the standards our facilitators are held to, and owns the ninety-day follow-through that turns training into changed habits.
+Obruche leads People & Culture at Cognis Group. She builds the teams behind our product, engineering and training work, sets the standards our facilitators are held to, and owns the ninety-day follow-through that turns training into changed habits.
 
 She is a senior HR and operations leader, most recently Chief Operating Officer at Garment Care Ltd, having risen through its HR leadership, and before that Human Resources Manager at Bx-Edge Limited. Her work covers workforce strategy, organisational development, culture change and business performance. She holds a degree in Educational Psychology from the University of Lagos and several professional HR and management qualifications.
 

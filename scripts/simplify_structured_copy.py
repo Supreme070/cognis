@@ -16,9 +16,9 @@ SCRIPT_RE = re.compile(
 
 COPY_REPLACEMENTS = {
     "Cognis Group is an AI company that builds, deploys, and governs AI systems that permanently transform organizations. Three core practices: AI Strategy & Advisory, AI Training & Workforce Development, and AI Agent & Automation Engineering.":
-        "Cognis Group helps organisations decide where AI can help, train their people and build safe tools for everyday work. Its three main services are AI Strategy & Advisory, AI Training & Workforce Development, and AI Agent & Automation Engineering.",
+        "Cognis Group builds AI software for African banks, governments and enterprises. Its products include Command Centre, Cognis Brain, MarketSage and Migratio. It also provides AI training, agent and automation engineering, and AI strategy advisory.",
     "AI company that builds, deploys, and governs AI systems that permanently transform organizations":
-        "AI consulting and engineering company helping organisations plan, build and use AI safely",
+        "AI software company building products for African banks, governments and enterprises",
     "Cognis Group assesses organizational AI readiness, identifies high-value AI use cases, and builds a clear, executable roadmap from initial strategy through to live deployment and measurable business impact.":
         "Cognis Group helps organisations choose useful AI opportunities and create a clear plan with priorities, owners, costs, safeguards and measures of success.",
     "Cognis Group develops AI literacy across entire organizations — from executive leadership to operational teams — building the mindset, capability, and governance discipline required to work with AI effectively and responsibly at scale.":

@@ -48,17 +48,17 @@ WHITE_SKIN = {
     "confirm-subscription/index.html",
 }
 
-NAV = [("home", "/", "Home"), ("about", "/about-us/", "About Us"), ("services", "/our-services/", "Services"),
-       ("products", "/products/", "Products"), ("insights", "/blog/", "Insights")]
+NAV = [("home", "/", "Home"), ("products", "/products/", "Products"), ("services", "/our-services/", "Services"),
+       ("about", "/about-us/", "About Us"), ("insights", "/blog/", "Insights")]
 EXPLORE = [("/why-cognis/", "Why Cognis", "The case for working with us"),
            ("/case-studies/", "Case Studies", "AI shipped to governed production"),
            ("/how-we-work/", "How We Work", "Six phases, designed to ship")]
 # Products dropdown. Tag is "New", "Soon", or "". "New" tags and the footer
 # launch link hide themselves from 2027-01-01 (cognis.js expireNewTags).
-PRODUCTS = [("https://brain.cognis.group", "/assets/products/cognis-brain-icon.svg", "Cognis Brain", "Private AI on your own servers", ""),
+PRODUCTS = [("https://commandcentre.africa/", "/assets/command-centre-icon.svg", "Command Centre", "One view of every site and system", ""),
+            ("https://brain.cognis.group", "/assets/products/cognis-brain-icon.svg", "Cognis Brain", "Private AI on your own servers", ""),
             ("https://www.marketsage.africa", "/assets/marketsage-logo.png", "MarketSage", "Marketing that plans and converts", ""),
             ("https://migratio.cognis.group", "/assets/products/migratio-icon.svg", "Migratio", "Data migration you can prove", ""),
-            ("https://commandcentre.africa/", "/assets/command-centre-icon.svg", "Command Centre", "One view of every site and system", ""),
             ("https://academy.cognis.group", "/assets/logo-kit/cognis-app-icon.svg", "Cognis Academy", "AI training for teams", "New"),
             ("https://imisilab.cognis.group", "/assets/imisilab-mark.svg", "Imisi Lab", "Coding and AI for kids 6 to 13", "New"),
             ("/products/#new", "/assets/products/eko-one-mark.svg", "Eko One", "Lagos services, in your language", "Soon")]
