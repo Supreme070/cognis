@@ -6,11 +6,9 @@ Generated from canonical public HTML. This is an extraction, not independent ver
 
 Source: https://cognis.group/
 
-Operations and AI software products for Africa
+# Operations and AI software products for Africa.
 
-# What We Touch, We Change.
-
-Quod Tango Muto
+What We Touch, We Change · Quod Tango Muto
 
 Cognis builds operations and AI software products for African banks, government agencies and enterprises. Our flagship, Command Centre, gives you one live view of every site and system, on your own servers. Cognis Academy trains your teams in AI.
 
