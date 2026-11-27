@@ -302,7 +302,7 @@ Trusted across Africa
 
 # Helping African organisations put AI to work
 
-We build AI software for African banks, governments and enterprises, and we train the teams who run it. Command Centre is our flagship.
+We build operations and AI software products for African banks, government agencies and enterprises, and we train the teams who run it. Command Centre is our flagship.
 
 [Get Started](/contact/)
 
@@ -338,7 +338,7 @@ Simple
 
 About Us
 
-## An AI software company
+## A software products company
 
 ## committed to building
 

@@ -165,7 +165,7 @@ export const ROUTES = [
     out: 'about-us/index.html',
     title: 'About Us | Cognis Group',
     description:
-      'Meet Cognis Group, the Lagos company that builds AI software for African banks, governments and enterprises, and trains the teams who run it.',
+      'Meet Cognis Group, the Lagos company that builds operations and AI software products for African banks, government agencies and enterprises.',
     ogImage: `${ORIGIN}/og/cognis-og-1200x630.jpg`,
     extraSchema: [
       {
