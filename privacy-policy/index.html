@@ -277,13 +277,14 @@
   </ul>
 
   <h2>4. Cookies and analytics</h2>
-  <p>This site runs a minimal-cookie approach. We use only strictly necessary cookies for routing, session handling, and security. We do not run advertising or cross-site tracking pixels. Where we measure aggregate site health, we use privacy-respecting, server-side analytics with no personal identifiers.</p>
+  <p>This site runs a minimal-cookie approach. We use only strictly necessary cookies for routing, session handling, and security. We do not run advertising or cross-site tracking pixels. To see which pages are read and how visitors find us, we use PostHog in cookieless mode: it sets no cookies, counts visits with a privacy-preserving hash, does not store IP addresses, and does not record sessions or what you type into forms.</p>
 
   <h2>5. Who we share it with</h2>
   <p>We share personal data with a small set of vetted service providers strictly to run the business:</p>
   <ul>
     <li>Infrastructure and CDN (Cloudflare) for hosting and delivery.</li>
     <li>Form processing (Web3Forms) for routing contact and newsletter submissions.</li>
+    <li>Website analytics (PostHog, in cookieless mode) for counting visits and seeing how visitors find us.</li>
     <li>Business email and document platforms for internal collaboration.</li>
     <li>Advisers and processors covered by confidentiality and data-processing agreements.</li>
   </ul>
@@ -643,5 +644,6 @@
 })();
 </script>
 <!-- cognis-products-nav:end -->
-<script defer src="/assets/logo-motion.js"></script><script defer src="/assets/ask-cognis.js"></script></body>
+<script defer src="/assets/logo-motion.js"></script><script defer src="/assets/ask-cognis.js"></script><script defer src="/assets/cg-analytics.js" data-cognis-analytics></script>
+</body>
 </html>

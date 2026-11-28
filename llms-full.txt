@@ -2992,7 +2992,7 @@ Legal obligation — retaining records required by Nigerian tax, corporate, or r
 
 ## 4. Cookies and analytics
 
-This site runs a minimal-cookie approach. We use only strictly necessary cookies for routing, session handling, and security. We do not run advertising or cross-site tracking pixels. Where we measure aggregate site health, we use privacy-respecting, server-side analytics with no personal identifiers.
+This site runs a minimal-cookie approach. We use only strictly necessary cookies for routing, session handling, and security. We do not run advertising or cross-site tracking pixels. To see which pages are read and how visitors find us, we use PostHog in cookieless mode: it sets no cookies, counts visits with a privacy-preserving hash, does not store IP addresses, and does not record sessions or what you type into forms.
 
 ## 5. Who we share it with
 
@@ -3001,6 +3001,7 @@ We share personal data with a small set of vetted service providers strictly to 
 Infrastructure and CDN (Cloudflare) for hosting and delivery.
 
 Form processing (Web3Forms) for routing contact and newsletter submissions.
+Website analytics (PostHog, in cookieless mode) for counting visits and seeing how visitors find us.
 
 Business email and document platforms for internal collaboration.
 
